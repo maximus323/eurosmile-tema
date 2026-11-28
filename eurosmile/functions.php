@@ -6,6 +6,7 @@ defined( 'ABSPATH' ) || exit;
 require_once get_theme_file_path( 'inc/content.php' );
 require_once get_theme_file_path( 'inc/schema.php' );
 require_once get_theme_file_path( 'inc/admin.php' );
+require_once get_theme_file_path( 'inc/form.php' );
 
 add_action(
 	'after_setup_theme',

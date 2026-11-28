@@ -383,6 +383,10 @@ function es_schema(): array {
 							es_f( 'title', 'Titlu' ),
 							es_f( 'lead', 'Text' ),
 							es_f( 'note', 'Notă', 'textarea' ),
+							es_f( 'form_title', 'Formular: titlu' ),
+							es_f( 'form_button', 'Formular: textul butonului' ),
+							es_f( 'form_success', 'Formular: mesaj după trimitere', 'textarea' ),
+							es_f( 'form_privacy', 'Formular: text despre date personale', 'textarea', array( 'help' => 'Linkul către Politica de confidențialitate se adaugă automat.' ) ),
 						),
 					)
 				),

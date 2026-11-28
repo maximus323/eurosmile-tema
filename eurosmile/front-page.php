@@ -210,6 +210,7 @@ $es_map_m   = es_image( es( 'contact.map_mobile' ) );
       <?php endif; ?>
       <a class="call-card" href="<?php echo esc_url( 'mailto:' . $es_email ); ?>"><i><?php echo es_icon( 'mail' ); ?></i><span>E-mail<b><?php echo esc_html( $es_email ); ?></b></span></a>
     </div>
+    <?php es_contact_form(); ?>
     <p class="small center"><?php es_e( 'booking.note' ); ?></p>
   </div>
 </section>

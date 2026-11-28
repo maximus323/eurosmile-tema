@@ -293,7 +293,7 @@
       "alt": "Radiografie din etapa finală: sinus lift extern dreapta și stânga și multe implanturi",
       "label": "Etapa finală",
       "after": false,
-      "note": "Îndepărtarea lucrărilor existente pe dinți, sinus lift extern dreapta/stânga și multe implanturi, ce înlocuiesc rădăcinile dinților lipsă."
+      "note": "La 10 ani după îndepărtarea lucrărilor"
      },
      {
       "image": "c11-dupa.webp",
@@ -1172,7 +1172,11 @@
  "booking": {
   "title": "Programați-vă acum",
   "lead": "Sunați-ne și stabilim împreună ziua și ora.",
-  "note": "Vă rugăm să nu trimiteți pe e-mail detalii medicale sensibile: le discutăm la consultație."
+  "note": "Vă rugăm să nu trimiteți pe e-mail detalii medicale sensibile: le discutăm la consultație.",
+  "form_title": "Sau scrieți-ne un mesaj",
+  "form_button": "Trimite",
+  "form_success": "Mulțumim! Mesajul a fost trimis. Vă răspundem cât mai curând.",
+  "form_privacy": "Folosim datele trimise doar pentru a vă răspunde."
  },
  "contact": {
   "title": "Cum ajungeți",
