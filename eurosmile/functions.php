@@ -185,6 +185,46 @@ add_filter(
 remove_action( 'wp_head', 'feed_links', 2 );
 remove_action( 'wp_head', 'feed_links_extra', 3 );
 
+/** Páginas legales que trae el tema (texto en legal/{slug}.html). */
+function es_legal_pages(): array {
+	return array(
+		'politica-de-confidentialitate' => 'Politica de confidențialitate',
+		'politica-de-cookies'           => 'Politica de cookies',
+		'termeni-si-conditii'           => 'Termeni și condiții',
+	);
+}
+
+/** Crea las páginas legales que falten; las que ya existen no se tocan. */
+function es_create_legal_pages(): void {
+	foreach ( es_legal_pages() as $slug => $title ) {
+		$file = get_theme_file_path( "legal/{$slug}.html" );
+		if ( get_page_by_path( $slug ) || ! is_file( $file ) ) {
+			continue;
+		}
+		$html = str_replace( '{{home}}', untrailingslashit( home_url() ), (string) file_get_contents( $file ) );
+		wp_insert_post(
+			array(
+				'post_type'    => 'page',
+				'post_status'  => 'publish',
+				'post_name'    => $slug,
+				'post_title'   => $title,
+				'post_content' => $html,
+			)
+		);
+	}
+	update_option( 'eurosmile_legal_pages', array_keys( es_legal_pages() ), false );
+}
+
+/** Con el tema ya activo, una página legal nueva se crea la próxima vez que se entra al panel. */
+add_action(
+	'admin_init',
+	static function (): void {
+		if ( get_option( 'eurosmile_legal_pages' ) !== array_keys( es_legal_pages() ) && current_user_can( 'publish_pages' ) ) {
+			es_create_legal_pages();
+		}
+	}
+);
+
 /** Al activar el tema: guarda el contenido inicial, anota lo que ya existía y crea las páginas legales, sin pisar nada. */
 add_action(
 	'after_switch_theme',
@@ -192,10 +232,7 @@ add_action(
 		if ( ! is_array( get_option( 'eurosmile_content' ) ) ) {
 			add_option( 'eurosmile_content', es_defaults() );
 		}
-		$pages = array(
-			'politica-de-confidentialitate' => 'Politica de confidențialitate',
-			'politica-de-cookies'           => 'Politica de cookies',
-		);
+		$pages = es_legal_pages();
 		if ( ! is_array( get_option( 'eurosmile_old_content' ) ) ) {
 			$old = get_posts(
 				array(
@@ -208,21 +245,6 @@ add_action(
 			$keep = array_filter( array_map( static fn( string $slug ): int => (int) get_page_by_path( $slug )?->ID, array_keys( $pages ) ) );
 			add_option( 'eurosmile_old_content', array_values( array_diff( array_map( 'intval', $old ), $keep ) ), '', false );
 		}
-		foreach ( $pages as $slug => $title ) {
-			$file = get_theme_file_path( "legal/{$slug}.html" );
-			if ( get_page_by_path( $slug ) || ! is_file( $file ) ) {
-				continue;
-			}
-			$html = str_replace( '{{home}}', untrailingslashit( home_url() ), (string) file_get_contents( $file ) );
-			wp_insert_post(
-				array(
-					'post_type'    => 'page',
-					'post_status'  => 'publish',
-					'post_name'    => $slug,
-					'post_title'   => $title,
-					'post_content' => $html,
-				)
-			);
-		}
+		es_create_legal_pages();
 	}
 );

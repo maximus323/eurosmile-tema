@@ -31,9 +31,13 @@ $es_email  = (string) es( 'general.email' );
     <nav aria-label="Informații legale">
       <a href="<?php echo esc_url( home_url( '/politica-de-confidentialitate/' ) ); ?>">Confidențialitate</a>
       <a href="<?php echo esc_url( home_url( '/politica-de-cookies/' ) ); ?>">Cookies</a>
+      <a href="<?php echo esc_url( home_url( '/termeni-si-conditii/' ) ); ?>">Termeni și condiții</a>
       <a href="https://anpc.ro/" target="_blank" rel="noopener noreferrer">ANPC</a>
-      <a href="https://reclamatiisal.anpc.ro/" target="_blank" rel="noopener noreferrer">ANPC SAL</a>
     </nav>
+  </div>
+  <div class="wrap footer-badges">
+    <a href="https://reclamatiisal.anpc.ro/" target="_blank" rel="noopener noreferrer"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/anpc-sal.png' ) ); ?>" width="250" height="60" alt="ANPC – Soluționarea alternativă a litigiilor" loading="lazy"></a>
+    <a href="https://consumer-redress.ec.europa.eu/dispute-resolution-bodies_en" target="_blank" rel="noopener noreferrer"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/anpc-sol.png' ) ); ?>" width="250" height="60" alt="Soluționarea online a litigiilor" loading="lazy"></a>
   </div>
 </footer>
 
