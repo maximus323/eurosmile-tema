@@ -108,6 +108,9 @@ add_action(
 			),
 			'geo'       => array( '@type' => 'GeoCoordinates', 'latitude' => 44.4178544, 'longitude' => 26.0029068 ),
 		);
+		if ( es( 'footer.cui' ) ) {
+			$data['taxID'] = (string) es( 'footer.cui' );
+		}
 		if ( is_numeric( $rating ) && (int) es( 'general.reviews_count' ) > 0 ) {
 			$data['aggregateRating'] = array( '@type' => 'AggregateRating', 'ratingValue' => $rating, 'reviewCount' => (string) es( 'general.reviews_count' ), 'bestRating' => '5' );
 		}

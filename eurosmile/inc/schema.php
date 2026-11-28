@@ -48,6 +48,7 @@ function es_schema(): array {
 							es_f( 'address', 'Adresă', 'textarea' ),
 							es_f( 'schedule', 'Program', 'textarea' ),
 							es_f( 'legal_name', 'Numele firmei' ),
+							es_f( 'cui', 'CUI (cod fiscal)', 'text', array( 'help' => 'Apare în subsol, după numele firmei.' ) ),
 						),
 					)
 				),
