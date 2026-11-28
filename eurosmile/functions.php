@@ -53,6 +53,58 @@ add_action(
 	1
 );
 
+/**
+ * Horario para Google (datos estructurados). El texto visible se edita en «Conținut site»;
+ * si cambia el horario, hay que cambiarlo también aquí.
+ */
+const ES_OPENING_HOURS = array(
+	array( array( 'Monday', 'Wednesday', 'Friday' ), '14:00', '20:00' ),
+	array( array( 'Tuesday', 'Thursday' ), '08:00', '13:00' ),
+);
+
+/** Descripción para Google de las páginas legales. */
+const ES_LEGAL_DESCRIPTIONS = array(
+	'politica-de-confidentialitate' => 'Cum prelucrează Eurosmile datele personale ale pacienților și vizitatorilor site-ului și ce drepturi aveți, conform RGPD.',
+	'politica-de-cookies'           => 'Site-ul Eurosmile nu folosește cookie-uri, statistici de trafic sau publicitate. Află ce servicii externe sunt legate de pe site.',
+	'termeni-si-conditii'           => 'Termenii de folosire a site-ului Eurosmile: programări, prețuri, rezultate prezentate, drepturi de autor și reclamații.',
+);
+
+/* Seguridad: no anunciar la versión de WordPress, cerrar XML-RPC y no listar usuarios a quien no ha iniciado sesión. */
+remove_action( 'wp_head', 'wp_generator' );
+add_filter( 'the_generator', '__return_empty_string' );
+add_filter( 'xmlrpc_enabled', '__return_false' );
+remove_action( 'wp_head', 'rsd_link' );
+add_filter(
+	'wp_headers',
+	static function ( array $headers ): array {
+		unset( $headers['X-Pingback'] );
+		return $headers;
+	}
+);
+add_filter(
+	'rest_endpoints',
+	static function ( array $endpoints ): array {
+		if ( ! is_user_logged_in() ) {
+			unset( $endpoints['/wp/v2/users'], $endpoints['/wp/v2/users/(?P<id>[\d]+)'] );
+		}
+		return $endpoints;
+	}
+);
+
+add_action(
+	'wp_head',
+	static function (): void {
+		if ( es_has_seo_plugin() || ! is_page() ) {
+			return;
+		}
+		$slug = (string) get_post_field( 'post_name', get_queried_object_id() );
+		if ( isset( ES_LEGAL_DESCRIPTIONS[ $slug ] ) ) {
+			printf( '<meta name="description" content="%s">' . "\n", esc_attr( ES_LEGAL_DESCRIPTIONS[ $slug ] ) );
+		}
+	},
+	2
+);
+
 /** Con un plugin de SEO activo, el título y las etiquetas sociales son cosa suya. */
 function es_has_seo_plugin(): bool {
 	return defined( 'WPSEO_VERSION' ) || defined( 'RANK_MATH_VERSION' ) || defined( 'AIOSEO_VERSION' );
@@ -107,6 +159,10 @@ add_action(
 				'addressCountry'  => 'RO',
 			),
 			'geo'       => array( '@type' => 'GeoCoordinates', 'latitude' => 44.4178544, 'longitude' => 26.0029068 ),
+		);
+		$data['openingHoursSpecification'] = array_map(
+			static fn( array $slot ): array => array( '@type' => 'OpeningHoursSpecification', 'dayOfWeek' => $slot[0], 'opens' => $slot[1], 'closes' => $slot[2] ),
+			ES_OPENING_HOURS
 		);
 		if ( es( 'footer.cui' ) ) {
 			$data['taxID'] = (string) es( 'footer.cui' );

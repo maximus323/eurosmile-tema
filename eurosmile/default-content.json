@@ -1186,7 +1186,7 @@
   "address_title": "Centrul Medical Brâncuși, etaj 2, cabinet 4",
   "address_text": "Drumul Valea Doftanei nr. 113, Sector 6, 061981 București",
   "schedule_title": "Program",
-  "schedule_text": "Luni – Vineri: 09:00 – 18:00\nSâmbătă și duminică: doar cu programare",
+  "schedule_text": "Luni, miercuri, vineri: 14:00 – 20:00\nMarți și joi: 08:00 – 13:00",
   "transport_title": "Transport în comun",
   "transport_text": "Troleibuzul 93, stația Cartier Constantin Brâncuși (capăt de linie)",
   "directions_label": "Indicații în Google Maps",
@@ -1201,8 +1201,8 @@
     "a": "Consultația primară costă 100 lei. Consultația de specialitate, în care facem planul de tratament cu toate etapele și costurile, costă 200 lei."
    },
    {
-    "q": "Lucrați și sâmbăta sau duminica?",
-    "a": "De luni până vineri avem program între 09:00 și 18:00. În weekend vă primim doar cu programare: sunați-ne la 0723 198 723."
+    "q": "Care este programul cabinetului?",
+    "a": "Luni, miercuri și vineri avem program între 14:00 și 20:00, iar marți și joi între 08:00 și 13:00. Pentru o programare sunați-ne la 0723 198 723."
    },
    {
     "q": "Ce implanturi folosiți și cât costă?",
@@ -1225,7 +1225,7 @@
  "footer": {
   "tagline": "Cabinet de medicină dentară în Centrul Medical Brâncuși, din 1 decembrie 2010.",
   "address": "Drumul Valea Doftanei 113, etaj 2, cabinet 4\nSector 6, 061981 București",
-  "schedule": "Luni – Vineri: 09:00 – 18:00\nWeekend: cu programare",
+  "schedule": "Luni, miercuri, vineri: 14:00 – 20:00\nMarți și joi: 08:00 – 13:00",
   "legal_name": "CMI Lazăr Cristina Alina · Eurosmile",
   "cui": "27681001"
  },
