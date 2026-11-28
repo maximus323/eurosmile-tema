@@ -132,9 +132,9 @@ function es_form_notice(): string {
 	$status   = isset( $_GET['es_form'] ) ? sanitize_key( wp_unslash( $_GET['es_form'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification
 	$messages = array(
 		'sent'    => array( 'ok', es_form_text( 'success' ) ),
-		'invalid' => array( 'err', 'Vă rugăm să completați numele și o adresă de e-mail validă.' ),
-		'limit'   => array( 'err', 'Ați trimis deja mai multe mesaje. Vă rugăm să ne sunați sau să reveniți peste o oră.' ),
-		'error'   => array( 'err', 'Mesajul nu a putut fi trimis. Vă rugăm să ne sunați sau să ne scrieți direct pe e-mail.' ),
+		'invalid' => array( 'err', es_form_text( 'error_invalid' ) ),
+		'limit'   => array( 'err', es_form_text( 'error_limit' ) ),
+		'error'   => array( 'err', es_form_text( 'error_send' ) ),
 	);
 	if ( ! isset( $messages[ $status ] ) ) {
 		return '';
@@ -148,7 +148,7 @@ function es_form_field( string $key, string $label, string $type, bool $required
 	$attrs  = sprintf( 'id="%1$s" name="es_%2$s" maxlength="%3$d"', esc_attr( $id ), esc_attr( $key ), ES_FORM_LIMITS[ $key ] );
 	$attrs .= $required ? ' required' : '';
 	$attrs .= $autocomplete ? ' autocomplete="' . esc_attr( $autocomplete ) . '"' : '';
-	$mark   = $required ? ' <span class="req">(obligatoriu)</span>' : '';
+	$mark   = $required ? ' <span class="req">' . esc_html( es_form_text( 'required' ) ) . '</span>' : '';
 	$input  = 'textarea' === $type
 		? '<textarea ' . $attrs . ' rows="6"></textarea>'
 		: '<input type="' . esc_attr( $type ) . '" ' . $attrs . '>';
@@ -166,13 +166,13 @@ function es_contact_form(): void {
 			<p class="hp" aria-hidden="true"><label for="es-website">Website</label><input type="text" id="es-website" name="es_website" tabindex="-1" autocomplete="off"></p>
 			<div class="field-row">
 				<?php
-				echo es_form_field( 'name', 'Nume', 'text', true, 'name' ); // phpcs:ignore WordPress.Security.EscapeOutput
-				echo es_form_field( 'email', 'E-mail', 'email', true, 'email' ); // phpcs:ignore WordPress.Security.EscapeOutput
+				echo es_form_field( 'name', es_form_text( 'label_name' ), 'text', true, 'name' ); // phpcs:ignore WordPress.Security.EscapeOutput
+				echo es_form_field( 'email', es_form_text( 'label_email' ), 'email', true, 'email' ); // phpcs:ignore WordPress.Security.EscapeOutput
 				?>
 			</div>
 			<?php
-			echo es_form_field( 'subject', 'Subiect', 'text', false ); // phpcs:ignore WordPress.Security.EscapeOutput
-			echo es_form_field( 'message', 'Mesaj', 'textarea', false ); // phpcs:ignore WordPress.Security.EscapeOutput
+			echo es_form_field( 'subject', es_form_text( 'label_subject' ), 'text', false ); // phpcs:ignore WordPress.Security.EscapeOutput
+			echo es_form_field( 'message', es_form_text( 'label_message' ), 'textarea', false ); // phpcs:ignore WordPress.Security.EscapeOutput
 			?>
 			<p class="form-privacy small"><?php echo esc_html( es_form_text( 'privacy' ) ); ?> <a href="<?php echo esc_url( home_url( '/politica-de-confidentialitate/' ) ); ?>">Politica de confidențialitate</a>.</p>
 			<button type="submit" class="btn btn-primary"><?php echo esc_html( es_form_text( 'button' ) ); ?></button>

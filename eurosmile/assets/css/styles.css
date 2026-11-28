@@ -490,3 +490,7 @@ html:has(.lb[open]){overflow:hidden}
 .form-notice-ok{background:var(--blue-lt);border-color:var(--blue);color:var(--ink)}
 .form-notice-err{background:#fdecec;border-color:#c0392b;color:#7a1f16}
 @media (max-width:560px){.field-row{grid-template-columns:1fr}}
+
+/* Secciones añadidas desde el panel */
+.extra-text p{font-size:16px}
+.extra-text .btn-row{justify-content:center;margin-top:26px}

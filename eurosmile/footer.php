@@ -23,7 +23,7 @@ $es_email  = (string) es( 'general.email' );
     </div>
     <div>
       <h3>Program</h3>
-      <p><?php echo es_lines( (string) es( 'footer.schedule' ) ); ?></p>
+      <p><?php echo es_lines( es_schedule_text( 'footer.schedule' ) ); ?></p>
     </div>
   </div>
   <div class="wrap footer-bottom">
@@ -35,10 +35,15 @@ $es_email  = (string) es( 'general.email' );
       <a href="https://anpc.ro/" target="_blank" rel="noopener noreferrer">ANPC</a>
     </nav>
   </div>
+  <?php $es_badges = array_filter( (array) es_or_default( 'footer.badges' ), static fn( $b ): bool => is_array( $b ) && es_image( $b['image'] ?? '' ) ); ?>
+  <?php if ( $es_badges ) : ?>
   <div class="wrap footer-badges">
-    <a href="https://reclamatiisal.anpc.ro/" target="_blank" rel="noopener noreferrer"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/anpc-sal.png' ) ); ?>" width="250" height="60" alt="ANPC – Soluționarea alternativă a litigiilor" loading="lazy"></a>
-    <a href="https://consumer-redress.ec.europa.eu/dispute-resolution-bodies_en" target="_blank" rel="noopener noreferrer"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/anpc-sol.png' ) ); ?>" width="250" height="60" alt="Soluționarea online a litigiilor" loading="lazy"></a>
+    <?php foreach ( $es_badges as $es_badge ) : ?>
+      <?php $es_link = (string) ( $es_badge['link'] ?? '' ); ?>
+      <?php echo $es_link ? '<a href="' . esc_url( $es_link ) . '" target="_blank" rel="noopener noreferrer">' : '<span>'; ?><?php es_img( $es_badge['image'], (string) ( $es_badge['alt'] ?? '' ) ); ?><?php echo $es_link ? '</a>' : '</span>'; ?>
+    <?php endforeach; ?>
   </div>
+  <?php endif; ?>
 </footer>
 
 <dialog class="lb" id="lb" aria-label="Fotografie mărită">

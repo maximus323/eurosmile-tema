@@ -47,7 +47,9 @@ $es_map_m   = es_image( es( 'contact.map_mobile' ) );
   </div>
   <a class="hero-down" href="#alege" aria-label="Mergi la conținut"><?php echo es_icon( 'down' ); ?></a>
 </section>
+<?php es_extra_sections( 'acasa' ); ?>
 
+<?php if ( es_section_on( 'alege' ) ) : ?>
 <section class="band-blue" id="alege" aria-labelledby="alege-t">
   <div class="wrap">
     <h2 class="band-title" id="alege-t"><?php es_e( 'band.title' ); ?></h2>
@@ -60,7 +62,10 @@ $es_map_m   = es_image( es( 'contact.map_mobile' ) );
     </ul>
   </div>
 </section>
+<?php endif; ?>
+<?php es_extra_sections( 'alege' ); ?>
 
+<?php if ( es_section_on( 'despre' ) ) : ?>
 <section class="section about" id="despre" aria-labelledby="despre-t">
   <div class="wrap about-grid">
     <figure class="about-photo reveal">
@@ -81,7 +86,10 @@ $es_map_m   = es_image( es( 'contact.map_mobile' ) );
     </div>
   </div>
 </section>
+<?php endif; ?>
+<?php es_extra_sections( 'despre' ); ?>
 
+<?php if ( es_section_on( 'tratamente' ) ) : ?>
 <section id="tratamente" aria-labelledby="trat-t">
   <h2 class="visually-hidden" id="trat-t">Tratamente</h2>
 
@@ -123,7 +131,10 @@ $es_map_m   = es_image( es( 'contact.map_mobile' ) );
     </div>
   </div>
 </section>
+<?php endif; ?>
+<?php es_extra_sections( 'tratamente' ); ?>
 
+<?php if ( es_section_on( 'rezultate' ) ) : ?>
 <section class="section results" id="rezultate" aria-labelledby="rez-t">
   <div class="wrap">
     <h2 class="h-line center" id="rez-t"><?php es_e( 'results.title' ); ?></h2>
@@ -147,7 +158,10 @@ $es_map_m   = es_image( es( 'contact.map_mobile' ) );
     <?php endif; ?>
   </div>
 </section>
+<?php endif; ?>
+<?php es_extra_sections( 'rezultate' ); ?>
 
+<?php if ( es_section_on( 'tarife' ) ) : ?>
 <section class="section prices" id="tarife" aria-labelledby="tarife-t">
   <div class="wrap">
     <h2 class="h-line center" id="tarife-t"><?php es_e( 'prices.title' ); ?></h2>
@@ -172,7 +186,10 @@ $es_map_m   = es_image( es( 'contact.map_mobile' ) );
     </div>
   </div>
 </section>
+<?php endif; ?>
+<?php es_extra_sections( 'tarife' ); ?>
 
+<?php if ( es_section_on( 'recenzii' ) ) : ?>
 <section class="reviews" id="recenzii" aria-labelledby="rec-t">
   <div class="reviews-bg" aria-hidden="true"><?php es_img( es( 'reviews.image' ) ); ?></div>
   <div class="wrap reviews-inner">
@@ -195,7 +212,10 @@ $es_map_m   = es_image( es( 'contact.map_mobile' ) );
     <a class="btn btn-white" href="<?php echo esc_url( (string) es( 'general.maps_url' ) ); ?>" target="_blank" rel="noopener noreferrer"><?php es_e( 'reviews.button' ); ?><?php echo $es_chev; ?></a>
   </div>
 </section>
+<?php endif; ?>
+<?php es_extra_sections( 'recenzii' ); ?>
 
+<?php if ( es_section_on( 'programare' ) ) : ?>
 <section class="section booking" id="programare" aria-labelledby="prog-t">
   <div class="wrap">
     <div class="booking-head">
@@ -214,7 +234,10 @@ $es_map_m   = es_image( es( 'contact.map_mobile' ) );
     <p class="small center"><?php es_e( 'booking.note' ); ?></p>
   </div>
 </section>
+<?php endif; ?>
+<?php es_extra_sections( 'programare' ); ?>
 
+<?php if ( es_section_on( 'contact' ) ) : ?>
 <section class="contact" id="contact" aria-labelledby="contact-t">
   <div class="map">
     <picture>
@@ -231,7 +254,7 @@ $es_map_m   = es_image( es( 'contact.map_mobile' ) );
       <h2 class="h-line" id="contact-t"><?php es_e( 'contact.title' ); ?></h2>
       <ul class="info">
         <li><i><?php echo es_icon( 'pin' ); ?></i><div><b><?php es_e( 'contact.address_title' ); ?></b><?php echo es_lines( (string) es( 'contact.address_text' ) ); ?></div></li>
-        <li><i><?php echo es_icon( 'clock' ); ?></i><div><b><?php es_e( 'contact.schedule_title' ); ?></b><?php echo es_lines( (string) es( 'contact.schedule_text' ) ); ?></div></li>
+        <li><i><?php echo es_icon( 'clock' ); ?></i><div><b><?php es_e( 'contact.schedule_title' ); ?></b><?php echo es_lines( es_schedule_text( 'contact.schedule_text' ) ); ?></div></li>
         <li><i><?php echo es_icon( 'bus' ); ?></i><div><b><?php es_e( 'contact.transport_title' ); ?></b><?php echo es_lines( (string) es( 'contact.transport_text' ) ); ?></div></li>
       </ul>
       <div class="btn-row">
@@ -241,7 +264,10 @@ $es_map_m   = es_image( es( 'contact.map_mobile' ) );
     </div>
   </div>
 </section>
+<?php endif; ?>
+<?php es_extra_sections( 'contact' ); ?>
 
+<?php if ( es_section_on( 'intrebari' ) ) : ?>
 <section class="section faq" id="intrebari" aria-labelledby="faq-t">
   <div class="wrap narrow-wrap">
     <h2 class="h-line center" id="faq-t"><?php es_e( 'faq.title' ); ?></h2>
@@ -250,6 +276,8 @@ $es_map_m   = es_image( es( 'contact.map_mobile' ) );
     <?php endforeach; ?>
   </div>
 </section>
+<?php endif; ?>
+<?php es_extra_sections( 'intrebari' ); ?>
 
 </main>
 <?php

@@ -12,11 +12,29 @@ function es_defaults(): array {
 	return $defaults;
 }
 
+/**
+ * Añade a lo guardado los campos que trae una versión nueva del tema, con su valor de fábrica.
+ * Nunca toca lo que ya existe, y las listas (casos, precios…) se dejan tal como las guardó la clienta.
+ */
+function es_fill_missing( array $saved, array $defaults ): array {
+	if ( array_is_list( $saved ) && array_is_list( $defaults ) ) {
+		return $saved;
+	}
+	foreach ( $defaults as $key => $value ) {
+		if ( ! array_key_exists( $key, $saved ) ) {
+			$saved[ $key ] = $value;
+		} elseif ( is_array( $value ) && is_array( $saved[ $key ] ) ) {
+			$saved[ $key ] = es_fill_missing( $saved[ $key ], $value );
+		}
+	}
+	return $saved;
+}
+
 function es_content(): array {
 	static $content = null;
 	if ( null === $content ) {
 		$saved   = get_option( 'eurosmile_content' );
-		$content = is_array( $saved ) ? array_replace( es_defaults(), $saved ) : es_defaults();
+		$content = is_array( $saved ) ? es_fill_missing( $saved, es_defaults() ) : es_defaults();
 	}
 	return $content;
 }
@@ -31,6 +49,75 @@ function es( string $path, mixed $default = '' ): mixed {
 		$value = $value[ $key ];
 	}
 	return $value;
+}
+
+/**
+ * Como es(), pero si el contenido guardado aún no tiene ese campo (llegó en una versión nueva del tema)
+ * usa el valor de fábrica. Si la clienta lo vació a propósito, se respeta lo vacío.
+ */
+function es_or_default( string $path ): mixed {
+	$value = es( $path, null );
+	if ( null !== $value ) {
+		return $value;
+	}
+	$value = es_defaults();
+	foreach ( explode( '.', $path ) as $key ) {
+		if ( ! is_array( $value ) || ! array_key_exists( $key, $value ) ) {
+			return null;
+		}
+		$value = $value[ $key ];
+	}
+	return $value;
+}
+
+/** Días de la semana: clave del panel => [nombre en rumano, nombre para Google]. */
+const ES_DAYS = array(
+	'mon' => array( 'Luni', 'Monday' ),
+	'tue' => array( 'Marți', 'Tuesday' ),
+	'wed' => array( 'Miercuri', 'Wednesday' ),
+	'thu' => array( 'Joi', 'Thursday' ),
+	'fri' => array( 'Vineri', 'Friday' ),
+	'sat' => array( 'Sâmbătă', 'Saturday' ),
+	'sun' => array( 'Duminică', 'Sunday' ),
+);
+
+/** Hora «8:00», «08.00» u «8» → «08:00». Vacío si no se entiende. */
+function es_time( string $text ): string {
+	if ( ! preg_match( '/^\s*(\d{1,2})(?:[:.](\d{2}))?\s*$/', $text, $m ) || (int) $m[1] > 24 || (int) ( $m[2] ?? 0 ) > 59 ) {
+		return '';
+	}
+	return sprintf( '%02d:%02d', (int) $m[1], (int) ( $m[2] ?? 0 ) );
+}
+
+/** Horario del panel: lista de [días (claves), abre, cierra], solo las filas completas. */
+function es_hours(): array {
+	$out = array();
+	foreach ( (array) es_or_default( 'general.hours' ) as $item ) {
+		$days   = array_keys( array_filter( array_intersect_key( (array) $item, ES_DAYS ) ) );
+		$opens  = es_time( (string) ( $item['opens'] ?? '' ) );
+		$closes = es_time( (string) ( $item['closes'] ?? '' ) );
+		if ( $days && $opens && $closes ) {
+			$out[] = array( $days, $opens, $closes );
+		}
+	}
+	return $out;
+}
+
+/** «Luni, miercuri, vineri» / «Marți și joi». */
+function es_days_label( array $days ): string {
+	$names = array_map( static fn( string $d ): string => ES_DAYS[ $d ][0], $days );
+	$names = array_map( static fn( string $n, int $i ): string => $i ? mb_strtolower( $n ) : $n, $names, array_keys( $names ) );
+	return 2 === count( $names ) ? implode( ' și ', $names ) : implode( ', ', $names );
+}
+
+/** Texto del horario para la web: sale de la tabla del panel, más la nota opcional. */
+function es_schedule_text( string $fallback_path ): string {
+	$lines = array_map( static fn( array $h ): string => es_days_label( $h[0] ) . ': ' . $h[1] . ' – ' . $h[2], es_hours() );
+	if ( ! $lines ) {
+		return (string) es( $fallback_path );
+	}
+	$note = trim( (string) es_or_default( 'general.hours_note' ) );
+	return implode( "\n", $note ? array_merge( $lines, array( $note ) ) : $lines );
 }
 
 function es_e( string $path ): void {

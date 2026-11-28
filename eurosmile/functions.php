@@ -7,6 +7,8 @@ require_once get_theme_file_path( 'inc/content.php' );
 require_once get_theme_file_path( 'inc/schema.php' );
 require_once get_theme_file_path( 'inc/admin.php' );
 require_once get_theme_file_path( 'inc/form.php' );
+require_once get_theme_file_path( 'inc/menus.php' );
+require_once get_theme_file_path( 'inc/sections.php' );
 
 add_action(
 	'after_setup_theme',
@@ -51,15 +53,6 @@ add_action(
 		printf( '<link rel="preload" href="%s" as="font" type="font/woff2" crossorigin>' . "\n", esc_url( get_theme_file_uri( 'assets/fonts/montserrat-latin.woff2' ) ) );
 	},
 	1
-);
-
-/**
- * Horario para Google (datos estructurados). El texto visible se edita en «Conținut site»;
- * si cambia el horario, hay que cambiarlo también aquí.
- */
-const ES_OPENING_HOURS = array(
-	array( array( 'Monday', 'Wednesday', 'Friday' ), '14:00', '20:00' ),
-	array( array( 'Tuesday', 'Thursday' ), '08:00', '13:00' ),
 );
 
 /** Descripción para Google de las páginas legales. */
@@ -160,10 +153,19 @@ add_action(
 			),
 			'geo'       => array( '@type' => 'GeoCoordinates', 'latitude' => 44.4178544, 'longitude' => 26.0029068 ),
 		);
-		$data['openingHoursSpecification'] = array_map(
-			static fn( array $slot ): array => array( '@type' => 'OpeningHoursSpecification', 'dayOfWeek' => $slot[0], 'opens' => $slot[1], 'closes' => $slot[2] ),
-			ES_OPENING_HOURS
-		);
+		// El mismo horario que se ve en la web (tabla «Program» del panel).
+		$hours = es_hours();
+		if ( $hours ) {
+			$data['openingHoursSpecification'] = array_map(
+				static fn( array $h ): array => array(
+					'@type'     => 'OpeningHoursSpecification',
+					'dayOfWeek' => array_map( static fn( string $d ): string => ES_DAYS[ $d ][1], $h[0] ),
+					'opens'     => $h[1],
+					'closes'    => $h[2],
+				),
+				$hours
+			);
+		}
 		if ( es( 'footer.cui' ) ) {
 			$data['taxID'] = (string) es( 'footer.cui' );
 		}

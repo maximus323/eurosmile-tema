@@ -1176,7 +1176,15 @@
   "form_title": "Sau scrieți-ne un mesaj",
   "form_button": "Trimite",
   "form_success": "Mulțumim! Mesajul a fost trimis. Vă răspundem cât mai curând.",
-  "form_privacy": "Folosim datele trimise doar pentru a vă răspunde."
+  "form_privacy": "Folosim datele trimise doar pentru a vă răspunde.",
+  "form_label_name": "Nume",
+  "form_label_email": "E-mail",
+  "form_label_subject": "Subiect",
+  "form_label_message": "Mesaj",
+  "form_required": "(obligatoriu)",
+  "form_error_invalid": "Vă rugăm să completați numele și o adresă de e-mail validă.",
+  "form_error_limit": "Ați trimis deja mai multe mesaje. Vă rugăm să ne sunați sau să reveniți peste o oră.",
+  "form_error_send": "Mesajul nu a putut fi trimis. Vă rugăm să ne sunați sau să ne scrieți direct pe e-mail."
  },
  "contact": {
   "title": "Cum ajungeți",
@@ -1227,9 +1235,18 @@
   "address": "Drumul Valea Doftanei 113, etaj 2, cabinet 4\nSector 6, 061981 București",
   "schedule": "Luni, miercuri, vineri: 14:00 – 20:00\nMarți și joi: 08:00 – 13:00",
   "legal_name": "CMI Lazăr Cristina Alina · Eurosmile",
-  "cui": "27681001"
+  "cui": "27681001",
+  "badges": [
+   { "image": "anpc-sal.png", "alt": "ANPC – Soluționarea alternativă a litigiilor", "link": "https://reclamatiisal.anpc.ro/" },
+   { "image": "anpc-sol.png", "alt": "Soluționarea online a litigiilor", "link": "https://consumer-redress.ec.europa.eu/dispute-resolution-bodies_en" }
+  ]
  },
  "general": {
+  "hours": [
+   { "mon": true, "tue": false, "wed": true, "thu": false, "fri": true, "sat": false, "sun": false, "opens": "14:00", "closes": "20:00" },
+   { "mon": false, "tue": true, "wed": false, "thu": true, "fri": false, "sat": false, "sun": false, "opens": "08:00", "closes": "13:00" }
+  ],
+  "hours_note": "",
   "phone1": "0723 198 723",
   "phone2": "0770 957 297",
   "email": "contact@eurosmile.ro",

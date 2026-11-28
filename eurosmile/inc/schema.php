@@ -46,9 +46,53 @@ function es_schema(): array {
 						'fields' => array(
 							es_f( 'tagline', 'Text de prezentare', 'textarea' ),
 							es_f( 'address', 'Adresă', 'textarea' ),
-							es_f( 'schedule', 'Program', 'textarea' ),
 							es_f( 'legal_name', 'Numele firmei' ),
 							es_f( 'cui', 'CUI (cod fiscal)', 'text', array( 'help' => 'Apare în subsol, după numele firmei.' ) ),
+							es_f(
+								'badges',
+								'Insigne în subsol (ANPC etc.)',
+								'repeater',
+								array(
+									'item_label' => 'alt',
+									'add'        => 'Adaugă o insignă',
+									'fields'     => array(
+										es_f( 'image', 'Imagine', 'image' ),
+										es_f( 'alt', 'Descriere', 'text', array( 'help' => 'De exemplu: ANPC – Soluționarea alternativă a litigiilor' ) ),
+										es_f( 'link', 'Link', 'link' ),
+									),
+								)
+							),
+						),
+					)
+				),
+				es_f(
+					'general',
+					'Program de lucru',
+					'group',
+					array(
+						'fields' => array(
+							es_f(
+								'hours',
+								'Intervale',
+								'repeater',
+								array(
+									'item_label' => 'opens',
+									'item_extra' => 'closes',
+									'add'        => 'Adaugă un interval',
+									'fields'     => array(
+										es_f( 'mon', 'Luni', 'bool' ),
+										es_f( 'tue', 'Marți', 'bool' ),
+										es_f( 'wed', 'Miercuri', 'bool' ),
+										es_f( 'thu', 'Joi', 'bool' ),
+										es_f( 'fri', 'Vineri', 'bool' ),
+										es_f( 'sat', 'Sâmbătă', 'bool' ),
+										es_f( 'sun', 'Duminică', 'bool' ),
+										es_f( 'opens', 'Deschis de la', 'text', array( 'help' => 'Ora, de exemplu 14:00.' ) ),
+										es_f( 'closes', 'Până la', 'text', array( 'help' => 'Ora, de exemplu 20:00.' ) ),
+									),
+								)
+							),
+							es_f( 'hours_note', 'Notă sub program (opțional)', 'textarea', array( 'help' => 'De exemplu: „Sâmbătă și duminică: închis”. Programul apare la „Cum ajungeți”, în subsol și pentru Google. Întrebarea frecventă despre program se schimbă separat, în fila Întrebări.' ) ),
 						),
 					)
 				),
@@ -392,6 +436,23 @@ function es_schema(): array {
 					)
 				),
 				es_f(
+					'booking',
+					'Formular: etichete și mesaje',
+					'group',
+					array(
+						'fields' => array(
+							es_f( 'form_label_name', 'Eticheta „Nume”' ),
+							es_f( 'form_label_email', 'Eticheta „E-mail”' ),
+							es_f( 'form_label_subject', 'Eticheta „Subiect”' ),
+							es_f( 'form_label_message', 'Eticheta „Mesaj”' ),
+							es_f( 'form_required', 'Textul pentru câmpurile obligatorii', 'text', array( 'help' => 'De exemplu: (obligatoriu)' ) ),
+							es_f( 'form_error_invalid', 'Mesaj: nume sau e-mail lipsă', 'textarea' ),
+							es_f( 'form_error_limit', 'Mesaj: prea multe mesaje', 'textarea' ),
+							es_f( 'form_error_send', 'Mesaj: e-mailul nu a plecat', 'textarea' ),
+						),
+					)
+				),
+				es_f(
 					'contact',
 					'Cum ajungeți',
 					'group',
@@ -400,8 +461,7 @@ function es_schema(): array {
 							es_f( 'title', 'Titlu' ),
 							es_f( 'address_title', 'Adresă: titlu' ),
 							es_f( 'address_text', 'Adresă: text', 'textarea' ),
-							es_f( 'schedule_title', 'Program: titlu' ),
-							es_f( 'schedule_text', 'Program: text', 'textarea' ),
+							es_f( 'schedule_title', 'Program: titlu', 'text', array( 'help' => 'Orele se schimbă în fila Date generale > Program de lucru.' ) ),
 							es_f( 'transport_title', 'Transport: titlu' ),
 							es_f( 'transport_text', 'Transport: text', 'textarea' ),
 							es_f( 'directions_label', 'Buton Google Maps: text' ),
@@ -443,5 +503,6 @@ function es_schema(): array {
 				),
 			),
 		),
+		'sections' => es_sections_schema(),
 	);
 }
