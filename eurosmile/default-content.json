@@ -1,0 +1,1237 @@
+{
+ "hero": {
+  "kicker": "Drumul Taberei – Brâncuși Medical (în incinta clinicii)",
+  "title": "Bine ați venit la Eurosmile",
+  "sub": "Cabinet de medicină dentară în cartierul Brâncuși, din 2010",
+  "phone_label": "Programare:",
+  "prices_label": "Vezi tarifele",
+  "rating_text": "din 5 stele · rating Google",
+  "image": "portada-luminoasa-1920.webp",
+  "image_mobile": "portada-luminoasa-m-675.webp",
+  "image_alt": "Sala de tratament a cabinetului Eurosmile din Centrul Medical Brâncuși"
+ },
+ "band": {
+  "title": "Alegeți ce vă interesează",
+  "items": [
+   {
+    "title": "Implanturi\nStraumann",
+    "text": "Implant de la 700 €, inclusiv All-on-4 și All-on-X cu încărcare imediată",
+    "link": "#implantologie",
+    "icon": "implant"
+   },
+   {
+    "title": "Aparate\ndentare",
+    "text": "Metalice sau safir, pentru copii și adulți",
+    "link": "#ortodontie",
+    "icon": "brackets"
+   },
+   {
+    "title": "Coroane\nși albire",
+    "text": "Zirconiu, ceramică integrală, albire cu laser",
+    "link": "#estetica",
+    "icon": "sparkle"
+   },
+   {
+    "title": "Stomatologie\npentru copii",
+    "text": "Ședință de acomodare, sigilări, tratamente blânde",
+    "link": "#copii",
+    "icon": "child"
+   }
+  ]
+ },
+ "about": {
+  "image": "cabinet-scaun-720.webp",
+  "image_alt": "Unitul stomatologic din cabinetul Eurosmile",
+  "caption": "Stomatologie în Drumul Taberei, din 1 decembrie 2010.",
+  "title": "Cine suntem",
+  "text": "Eurosmile funcționează din 1 decembrie 2010 la etajul 2, cabinetul 4, al Centrului Medical Brâncuși. Stomatologia a fost prima specialitate a centrului, alături de medicina de familie.\n\nLucrăm pe specializări: fiecare etapă a tratamentului o face medicul din echipă specializat și experimentat în ea. Echipa are o experiență neîntreruptă de peste 20 de ani în cosmetică dentară, protetică, implantologie, pedodonție, endodonție, ortodonție, chirurgie orală și profilaxie.\n\nPacienții noștri vin mai ales din cartierele Brâncuși, Drumul Taberei, Primavera și Latin și din zona străzilor Valea Oltului, Valea Argeșului, Valea Cricovului, Valea Danului și Valea Doftanei.",
+  "facts": [
+   {
+    "value": "2010",
+    "label": "deschis în Centrul Medical Brâncuși"
+   },
+   {
+    "value": "4,9★",
+    "label": "din 27 de recenzii pe Google"
+   },
+   {
+    "value": "10",
+    "label": "specialități sub același acoperiș"
+   },
+   {
+    "value": "100 lei",
+    "label": "prima consultație, prețuri publice"
+   }
+  ],
+  "button": "Vezi rezultatele noastre",
+  "link": "#rezultate"
+ },
+ "rows": [
+  {
+   "id": "implantologie",
+   "title": "Implanturi dentare",
+   "text": "Implantul înlocuiește rădăcina unui dinte pierdut: un șurub din titan de înaltă puritate, pus în os, peste care se fixează coroana, puntea sau proteza. Lucrăm cu implanturi Straumann.\n\nOsul are nevoie de aproximativ 3 luni la mandibulă și 4–6 luni la maxilar ca să se lege de implant. Când osul e insuficient facem sinus lift, iar pentru o arcadă întreagă, lucrări fixe pe 4 implanturi sau mai multe (All-on-4, All-on-X), cu încărcare imediată.",
+   "chips": [
+    {
+     "name": "Implant Straumann",
+     "price": "700 €",
+     "suffix": ""
+    },
+    {
+     "name": "Coroană pe implant",
+     "price": "de la 1.500 lei",
+     "suffix": ""
+    },
+    {
+     "name": "Sinus lift intern",
+     "price": "100 €",
+     "suffix": ""
+    }
+   ],
+   "btn1": "Vezi cazul All-on-4",
+   "btn1_link": "#caz-8",
+   "btn2": "Toate tarifele",
+   "btn2_link": "#tarife-implantologie",
+   "image": "rand-implant-736.webp",
+   "image_alt": "Radiografie panoramică cu patru implanturi la maxilar și implanturi la mandibulă, pacient Eurosmile",
+   "caption": "Radiografie reală, pacient Eurosmile"
+  },
+  {
+   "id": "ortodontie",
+   "title": "Ortodonție",
+   "text": "Aparatul dentar nu e un moft: dinții aliniați la timp previn cariile, bolile gingiei și pierderea dinților la maturitate. Recomandăm un prim consult ortodontic pe la 7 ani.\n\nFolosim aparate mobile și fixe, cu brackets metalici sau din safir, transparenți. Sunt o soluție atât pentru copii, cât și pentru adulți.",
+   "chips": [
+    {
+     "name": "Aparat mobil",
+     "price": "1.500 lei",
+     "suffix": ""
+    },
+    {
+     "name": "Fix metalic",
+     "price": "2.800 lei",
+     "suffix": "/arcadă"
+    },
+    {
+     "name": "Fix safir",
+     "price": "3.800 lei",
+     "suffix": "/arcadă"
+    }
+   ],
+   "btn1": "Vezi un caz tratat",
+   "btn1_link": "#caz-7",
+   "btn2": "Toate tarifele",
+   "btn2_link": "#tarife-ortodontie",
+   "image": "rand-ortodontie-553.webp",
+   "image_alt": "Dinți aliniați după tratamentul ortodontic, pacient de 15 ani",
+   "caption": "Rezultat real după tratament ortodontic"
+  },
+  {
+   "id": "endodontie",
+   "title": "Tratamente de canal",
+   "text": "„Cel mai bun implant este propria rădăcină.” Un dinte cu carie adâncă, infecție sau sensibilitate puternică la cald și rece se poate salva aproape mereu printr-un tratament de canal, urmat de obturație sau coroană.\n\nFacem și retratamente ale canalelor tratate anterior, inclusiv canale calcifiate sau foarte curbe, cu radiografie de control la final.",
+   "chips": [
+    {
+     "name": "Dinte monoradicular",
+     "price": "500 lei",
+     "suffix": ""
+    },
+    {
+     "name": "Premolar",
+     "price": "600 lei",
+     "suffix": ""
+    },
+    {
+     "name": "Molar",
+     "price": "800 lei",
+     "suffix": ""
+    }
+   ],
+   "btn1": "Vezi un retratament",
+   "btn1_link": "#caz-4",
+   "btn2": "Toate tarifele",
+   "btn2_link": "#tarife-endodontie",
+   "image": "rand-endodontie-900.webp",
+   "image_alt": "Radiografie la 6 luni după retratamentul de canal al incisivilor superiori",
+   "caption": "Control la 6 luni după retratament"
+  },
+  {
+   "id": "estetica",
+   "title": "Coroane și albire",
+   "text": "Când un dinte e prea distrus pentru o plombă, coroana îl protejează pe termen lung. Lucrăm cu zirconiu, ceramică integrală și porțelan pe zirconiu, alese după rezistența și aspectul de care aveți nevoie.\n\nPentru albire, mai întâi facem o igienizare profesională, apoi albim cu gutiere acasă sau cu laser în cabinet, cu fluorizare înainte și după.",
+   "chips": [
+    {
+     "name": "Coroană full zirconiu",
+     "price": "1.500 lei",
+     "suffix": ""
+    },
+    {
+     "name": "Albire acasă",
+     "price": "1.000 lei",
+     "suffix": ""
+    },
+    {
+     "name": "Albire cu laser",
+     "price": "1.300 lei",
+     "suffix": ""
+    }
+   ],
+   "btn1": "Vezi o arcadă refăcută",
+   "btn1_link": "#caz-10",
+   "btn2": "Toate tarifele",
+   "btn2_link": "#tarife-protetica",
+   "image": "rand-estetica-900.webp",
+   "image_alt": "Zâmbet după refacerea completă a arcadei superioare cu lucrări din zirconiu și ceramică",
+   "caption": "Arcadă superioară refăcută, pacientă Eurosmile"
+  },
+  {
+   "id": "copii",
+   "title": "Stomatologie pentru copii",
+   "text": "Dinții de lapte trebuie tratați. O infecție netratată poate afecta dintele permanent care crește dedesubt, iar un dinte pierdut prea devreme îi lasă pe ceilalți să erupă strâmb.\n\nÎncepem cu o ședință de acomodare, ca cel mic să cunoască cabinetul fără grabă. Apoi igienizări, sigilări și plombe adaptate dinților temporari.",
+   "chips": [
+    {
+     "name": "Ședință de acomodare",
+     "price": "150 lei",
+     "suffix": ""
+    },
+    {
+     "name": "Igienizare copil",
+     "price": "150 lei",
+     "suffix": ""
+    },
+    {
+     "name": "Sigilare",
+     "price": "150 lei",
+     "suffix": ""
+    }
+   ],
+   "btn1": "Programează copilul",
+   "btn1_link": "tel:+40723198723",
+   "btn2": "Toate tarifele",
+   "btn2_link": "#tarife-copii",
+   "image": "rand-copii-900.webp",
+   "image_alt": "Un copil se privește în oglindă în timpul consultului la Eurosmile",
+   "caption": ""
+  }
+ ],
+ "services": {
+  "title": "Toate specialitățile",
+  "items": [
+   {
+    "title": "Profilaxie",
+    "text": "Control la cel mult 6 luni, detartraj cu ultrasunete, periaj profesional, fluorizare și sigilări."
+   },
+   {
+    "title": "Terapia cariilor",
+    "text": "Caria incipientă nu doare. O prindem la control și o tratăm înainte să ajungă la nerv."
+   },
+   {
+    "title": "Endodonție",
+    "text": "Tratamente și retratamente de canal, cu radiografie de control."
+   },
+   {
+    "title": "Protetică",
+    "text": "Coroane, punți, inlay/onlay, proteze scheletate și acrilice, lucrări pe implanturi."
+   },
+   {
+    "title": "Implantologie",
+    "text": "Implanturi Straumann, sinus lift intern și extern, All-on-4, All-on-X."
+   },
+   {
+    "title": "Chirurgie orală",
+    "text": "Extracții, molari de minte incluși, rezecție apicală, premolarizări, chistectomii."
+   },
+   {
+    "title": "Ortodonție",
+    "text": "Aparate mobile și fixe, metalice sau safir, retainere și disjunctoare."
+   },
+   {
+    "title": "Parodontologie",
+    "text": "Gingii care sângerează sau se retrag: parodontometrie, chiuretaj, operație cu lambou, laser."
+   },
+   {
+    "title": "Cosmetică dentară",
+    "text": "Igienizare completă cu AirFlow, albire acasă sau cu laser."
+   },
+   {
+    "title": "Pedodonție",
+    "text": "Tratamente pentru dinții de lapte, adaptate vârstei și răbdării celor mici."
+   }
+  ]
+ },
+ "results": {
+  "title": "Rezultate reale din cabinet",
+  "lead": "Cazuri tratate la Eurosmile, cu fotografiile și radiografiile lor. Fără imagini de catalog. Atingeți o fotografie ca să o vedeți mărită.",
+  "more": "Vezi încă {n} cazuri",
+  "cases": [
+   {
+    "id": "caz-11",
+    "tag": "Implantologie · Sinus lift",
+    "title": "",
+    "text": "",
+    "hidden": false,
+    "titled": true,
+    "slider": false,
+    "stages_label": "",
+    "stages": [],
+    "photos": [
+     {
+      "image": "c11-inainte.webp",
+      "alt": "Radiografia inițială: pacient 50 ani care vine pentru tratament stomatologic",
+      "label": "Radiografia inițială",
+      "after": false,
+      "note": "Pacient 50 ani care vine pentru tratament stomatologic"
+     },
+     {
+      "image": "c11-etapa1.webp",
+      "alt": "Radiografie din etapa intermediară: sinus lift plus 3 implanturi",
+      "label": "Etapa intermediară",
+      "after": false,
+      "note": "Sinus lift plus 3 implanturi"
+     },
+     {
+      "image": "c11-etapa2.webp",
+      "alt": "Radiografie din etapa finală: sinus lift extern dreapta și stânga și multe implanturi",
+      "label": "Etapa finală",
+      "after": false,
+      "note": "Îndepărtarea lucrărilor existente pe dinți, sinus lift extern dreapta/stânga și multe implanturi, ce înlocuiesc rădăcinile dinților lipsă."
+     },
+     {
+      "image": "c11-dupa.webp",
+      "alt": "Radiografie la reevaluarea anuală, după 13 ani",
+      "label": "După 13 ani",
+      "after": true,
+      "note": "La reevaluarea anuală, după 13 ani"
+     },
+     {
+      "image": "c11-dupa2.webp",
+      "alt": "Arcadele pacientului la reevaluarea anuală, după 13 ani",
+      "label": "După 13 ani",
+      "after": true,
+      "note": "La reevaluarea anuală, după 13 ani"
+     }
+    ]
+   },
+   {
+    "id": "caz-8",
+    "tag": "Implantologie · All-on-4",
+    "title": "Reabilitare completă pe 8 implanturi",
+    "text": "Pacient de 50 de ani. Am extras dinții care nu mai puteau fi salvați, am pus 4 implanturi la mandibulă pentru lucrări fixe și am tratat dinții recuperabili. La maxilar, 4 implanturi cu încărcare imediată: dinți provizorii la 7 zile, lucrarea finală din compozit pe structură de titan, înșurubată, la 3 luni.",
+    "hidden": false,
+    "titled": false,
+    "slider": false,
+    "stages_label": "Vezi etapele (4)",
+    "stages": [
+     {
+      "image": "c8-etapa1.webp",
+      "alt": "Mandibula după extracții",
+      "label": "Mandibula după extracții"
+     },
+     {
+      "image": "c8-etapa2.webp",
+      "alt": "Radiografie cu cele 4 implanturi mandibulare",
+      "label": "4 implanturi mandibulare, la 4 luni"
+     },
+     {
+      "image": "c8-etapa3.webp",
+      "alt": "Maxilarul cu bonturile multi-unit",
+      "label": "Maxilar: bonturi multi-unit"
+     },
+     {
+      "image": "c8-etapa4.webp",
+      "alt": "Radiografie cu lucrarea All-on-4 la maxilar",
+      "label": "Radiografie cu lucrarea fixă"
+     }
+    ],
+    "photos": [
+     {
+      "image": "c8-inainte.webp",
+      "alt": "Arcadele pacientului înainte de reabilitare",
+      "label": "Înainte",
+      "after": false,
+      "note": ""
+     },
+     {
+      "image": "c8-dupa.webp",
+      "alt": "Zâmbetul pacientului cu lucrarea finală All-on-4",
+      "label": "După",
+      "after": true,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "caz-10",
+    "tag": "Endodonție · Protetică",
+    "title": "Arcada superioară refăcută complet",
+    "text": "Am îndepărtat lucrările vechi din zonele laterale și am tratat dinții frontali cu obturații mari din compozit. Tratamente și retratamente de canal la toți dinții maxilari prezenți, apoi lucrări din zirconiu și ceramică pe zirconiu.",
+    "hidden": false,
+    "titled": false,
+    "slider": false,
+    "stages_label": "",
+    "stages": [],
+    "photos": [
+     {
+      "image": "c10-inainte.webp",
+      "alt": "Arcada superioară cu obturații mari, înainte",
+      "label": "Înainte",
+      "after": false,
+      "note": ""
+     },
+     {
+      "image": "c10-dupa.webp",
+      "alt": "Zâmbetul pacientei după refacerea arcadei superioare",
+      "label": "După",
+      "after": true,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "caz-9",
+    "tag": "Protetică · Zirconiu",
+    "title": "Cei 4 dinți din față, refăcuți",
+    "text": "Tratamente de canal, alungire coronară selectivă și coroane full zirconiu, solidarizate pentru rezistență. Spațiul existent a fost împărțit cât mai estetic între cei patru dinți.",
+    "hidden": false,
+    "titled": false,
+    "slider": true,
+    "stages_label": "",
+    "stages": [],
+    "photos": [
+     {
+      "image": "c9-ba-inainte.webp",
+      "alt": "Înainte: incisivii superiori, cu o coroană veche",
+      "label": "Înainte",
+      "after": false,
+      "note": ""
+     },
+     {
+      "image": "c9-ba-dupa.webp",
+      "alt": "După: incisivii superiori cu coroane full zirconiu",
+      "label": "După",
+      "after": true,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "caz-12",
+    "tag": "Parodontologie",
+    "title": "Alungire coronară",
+    "text": "Pacienta 20 de ani care vine pentru îmbunătățirea esteticii gingivale.",
+    "hidden": false,
+    "titled": false,
+    "slider": true,
+    "stages_label": "",
+    "stages": [],
+    "photos": [
+     {
+      "image": "c12-ba-inainte.webp",
+      "alt": "Înainte: pacienta de 20 de ani, cu dinții scurți și gingia vizibilă",
+      "label": "Înainte",
+      "after": false,
+      "note": ""
+     },
+     {
+      "image": "c12-ba-dupa.webp",
+      "alt": "După: zâmbetul pacientei după alungirea coronară",
+      "label": "După",
+      "after": true,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "caz-7",
+    "tag": "Ortodonție",
+    "title": "Dinți îndreptați la 15 ani",
+    "text": "Pacient de 15 ani. Aliniere cu aparat fix și extracții de premolari pentru a face loc dinților.",
+    "hidden": false,
+    "titled": false,
+    "slider": false,
+    "stages_label": "Vezi și profilul",
+    "stages": [
+     {
+      "image": "c7-inainte2.webp",
+      "alt": "Profilul dinților înainte de tratament",
+      "label": "Înainte"
+     },
+     {
+      "image": "c7-dupa2.webp",
+      "alt": "Profilul dinților după tratament",
+      "label": "După"
+     }
+    ],
+    "photos": [
+     {
+      "image": "c7-inainte.webp",
+      "alt": "Dinți înghesuiți înainte de aparatul dentar",
+      "label": "Înainte",
+      "after": false,
+      "note": ""
+     },
+     {
+      "image": "c7-dupa.webp",
+      "alt": "Dinți aliniați după tratamentul ortodontic",
+      "label": "După",
+      "after": true,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "caz-1",
+    "tag": "Protetică",
+    "title": "Un singur dinte, refăcut estetic",
+    "text": "Pacient de 30 de ani, nemulțumit de aspectul incisivului central superior. Am refăcut dintele cu o coroană ceramică integrală.",
+    "hidden": true,
+    "titled": false,
+    "slider": true,
+    "stages_label": "",
+    "stages": [],
+    "photos": [
+     {
+      "image": "c1-ba-inainte.webp",
+      "alt": "Înainte: incisivul central superior",
+      "label": "Înainte",
+      "after": false,
+      "note": ""
+     },
+     {
+      "image": "c1-ba-dupa.webp",
+      "alt": "După: incisivul central cu coroană ceramică integrală",
+      "label": "După",
+      "after": true,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "caz-6",
+    "tag": "Implantologie · Sinus lift",
+    "title": "Trei implanturi, controlate după 5 ani",
+    "text": "Pacient de 35 de ani, fără dinți în cadranul 1. Sinus lift extern și 3 implanturi puse la 3 luni după extracții, cu tomografie pentru densitatea osului. Fotografia din dreapta e de la controlul anual, la 5 ani de la lucrarea finală.",
+    "hidden": true,
+    "titled": false,
+    "slider": false,
+    "stages_label": "Vezi radiografia implanturilor",
+    "stages": [
+     {
+      "image": "c6-etapa1.webp",
+      "alt": "Radiografie cu cele trei implanturi după sinus lift",
+      "label": "Sinus lift și 3 implanturi"
+     }
+    ],
+    "photos": [
+     {
+      "image": "c6-inainte.webp",
+      "alt": "Tomografie și arcada superioară fără dinți laterali",
+      "label": "Înainte",
+      "after": false,
+      "note": ""
+     },
+     {
+      "image": "c6-dupa.webp",
+      "alt": "Control la 5 ani de la lucrarea pe cele trei implanturi",
+      "label": "La 5 ani",
+      "after": true,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "caz-2",
+    "tag": "Tratament complex",
+    "title": "Ambele arcade, de la chirurgie la ortodonție",
+    "text": "Pacient de 40 de ani. Tratament chirurgical, endodontic, protetic și ortodontic, în mai multe etape.",
+    "hidden": true,
+    "titled": false,
+    "slider": false,
+    "stages_label": "Vezi etapele (4)",
+    "stages": [
+     {
+      "image": "c2-etapa1.webp",
+      "alt": "Etapă intermediară",
+      "label": "Etapă intermediară"
+     },
+     {
+      "image": "c2-etapa2.webp",
+      "alt": "Etapă intermediară",
+      "label": "Etapă intermediară"
+     },
+     {
+      "image": "c2-etapa3.webp",
+      "alt": "Etapă intermediară cu aparat",
+      "label": "Etapă intermediară"
+     },
+     {
+      "image": "c2-dupa2.webp",
+      "alt": "Rezultat final",
+      "label": "Rezultat final"
+     }
+    ],
+    "photos": [
+     {
+      "image": "c2-inainte.webp",
+      "alt": "Dinții pacientului înainte de tratamentul complex",
+      "label": "Înainte",
+      "after": false,
+      "note": ""
+     },
+     {
+      "image": "c2-dupa.webp",
+      "alt": "Rezultatul final după tratamentul complex",
+      "label": "După",
+      "after": true,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "caz-4",
+    "tag": "Endodonție · Retratament",
+    "title": "Infecție vindecată fără extracție",
+    "text": "Pacient de 40 de ani, cu lucrare pe 3 incisivi superiori și infecție mare la vârful rădăcinilor a doi dintre ei. Am îndepărtat lucrarea și am refăcut tratamentul de canal. La 6 luni, leziunea din os s-a micșorat vizibil.",
+    "hidden": true,
+    "titled": false,
+    "slider": false,
+    "stages_label": "Vezi radiografia imediat după",
+    "stages": [
+     {
+      "image": "c4-etapa1.webp",
+      "alt": "Radiografie imediat după retratament",
+      "label": "Imediat după retratament"
+     }
+    ],
+    "photos": [
+     {
+      "image": "c4-inainte.webp",
+      "alt": "Radiografie cu infecție la vârful rădăcinilor a doi incisivi",
+      "label": "Înainte",
+      "after": false,
+      "note": ""
+     },
+     {
+      "image": "c4-dupa.webp",
+      "alt": "Radiografie la 6 luni după retratament",
+      "label": "La 6 luni",
+      "after": true,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "caz-3",
+    "tag": "Endodonție",
+    "title": "Canale calcifiate, tratate",
+    "text": "Pacient de 65 de ani, cu canale calcifiate la dinții frontali inferiori. Radiografie de control după tratament.",
+    "hidden": true,
+    "titled": false,
+    "slider": false,
+    "stages_label": "",
+    "stages": [],
+    "photos": [
+     {
+      "image": "c3-inainte.webp",
+      "alt": "Radiografie cu canale calcifiate la dinții frontali inferiori",
+      "label": "Înainte",
+      "after": false,
+      "note": ""
+     },
+     {
+      "image": "c3-dupa.webp",
+      "alt": "Radiografie de control după tratamentul de canal",
+      "label": "După",
+      "after": true,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "caz-5",
+    "tag": "Endodonție",
+    "title": "Rădăcină curbată la 90 de grade",
+    "text": "Premolar cu vârful rădăcinii înclinat la aproximativ 90 de grade. Radiografie de control după tratamentul de canal.",
+    "hidden": true,
+    "titled": false,
+    "slider": false,
+    "stages_label": "",
+    "stages": [],
+    "photos": [
+     {
+      "image": "c5-inainte.webp",
+      "alt": "Premolar cu rădăcina curbată la aproape 90 de grade",
+      "label": "Înainte",
+      "after": false,
+      "note": ""
+     },
+     {
+      "image": "c5-dupa.webp",
+      "alt": "Radiografie de control după tratamentul de canal al premolarului",
+      "label": "După",
+      "after": true,
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ "prices": {
+  "title": "Tarife",
+  "lead": "Prețurile cabinetului, în lei, dacă nu scrie altfel. Costul exact al tratamentului vi-l spunem după consultație, în planul de tratament.",
+  "consult": [
+   {
+    "name": "Consultație primară",
+    "price": "100 lei"
+   },
+   {
+    "name": "Consultație de specialitate (plan de tratament)",
+    "price": "200 lei"
+   }
+  ],
+  "cats": [
+   {
+    "id": "cosmetica",
+    "title": "Igienizare și albire",
+    "rows": [
+     {
+      "name": "Detartraj cu ultrasunete + periaj profesional (ambele arcade)",
+      "price": "200 lei",
+      "note": ""
+     },
+     {
+      "name": "Fluorizare (ambele arcade)",
+      "price": "100 lei",
+      "note": ""
+     },
+     {
+      "name": "Igienizare completă: detartraj, periaj AirFlow, tratament antiinflamator și fluorizare (ambele arcade)",
+      "price": "400 lei",
+      "note": ""
+     },
+     {
+      "name": "Albire acasă: Opalescence 15% + gutiere",
+      "price": "1.000 lei",
+      "note": ""
+     },
+     {
+      "name": "Albire cu laser, în cabinet",
+      "price": "1.300 lei",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "endodontie",
+    "title": "Endodonție și obturații",
+    "rows": [
+     {
+      "name": "Tratament endodontic per primam, monoradicular",
+      "price": "500 lei",
+      "note": ""
+     },
+     {
+      "name": "Retratament endodontic monoradicular",
+      "price": "600 lei",
+      "note": ""
+     },
+     {
+      "name": "Tratament endodontic premolar per primam",
+      "price": "600 lei",
+      "note": ""
+     },
+     {
+      "name": "Tratament endodontic molar per primam",
+      "price": "800 lei",
+      "note": ""
+     },
+     {
+      "name": "Retratament premolar",
+      "price": "700 lei",
+      "note": ""
+     },
+     {
+      "name": "Retratament molar",
+      "price": "900 lei",
+      "note": ""
+     },
+     {
+      "name": "Ședință intermediară de tratament endodontic (Ca)",
+      "price": "150 lei",
+      "note": ""
+     },
+     {
+      "name": "Îndepărtare RCR (pivot) cu ultrasunete",
+      "price": "400 lei",
+      "note": ""
+     },
+     {
+      "name": "Obturație cu ciment ionomer de sticlă",
+      "price": "300 lei",
+      "note": ""
+     },
+     {
+      "name": "Obturație fotopolimerizabilă clasa I",
+      "price": "300 lei",
+      "note": ""
+     },
+     {
+      "name": "Obturație fotopolimerizabilă clasa II",
+      "price": "350 lei",
+      "note": ""
+     },
+     {
+      "name": "Obturație fotopolimerizabilă, dinți frontali",
+      "price": "350 lei",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "protetica",
+    "title": "Protetică",
+    "rows": [
+     {
+      "name": "Reconstituire corono-radiculară turnată (în laborator)",
+      "price": "500 lei",
+      "note": ""
+     },
+     {
+      "name": "Reconstituire cu pivot din fibră de sticlă",
+      "price": "450 lei",
+      "note": ""
+     },
+     {
+      "name": "Refacere bont protetic fără pivot",
+      "price": "250 lei",
+      "note": ""
+     },
+     {
+      "name": "Coroană metalo-ceramică Vita (porțelan), total fizionomică",
+      "price": "1.000 lei",
+      "note": ""
+     },
+     {
+      "name": "Coroană full zirconiu",
+      "price": "1.500 lei",
+      "note": ""
+     },
+     {
+      "name": "Coroană ceramică (porțelan) pe suport de zirconiu",
+      "price": "2.000 lei",
+      "note": ""
+     },
+     {
+      "name": "Coroană acrilat (realizată în laborator)",
+      "price": "400 lei",
+      "note": ""
+     },
+     {
+      "name": "Coroană PMMA (CAD/CAM)",
+      "price": "400 lei",
+      "note": ""
+     },
+     {
+      "name": "Coroană ceramică integrală",
+      "price": "1.800 lei",
+      "note": ""
+     },
+     {
+      "name": "Inlay / onlay integral ceramic",
+      "price": "1.300 lei",
+      "note": ""
+     },
+     {
+      "name": "Ablație coroană (per element)",
+      "price": "200 lei",
+      "note": ""
+     },
+     {
+      "name": "Proteză acrilică totală",
+      "price": "1.800 lei",
+      "note": ""
+     },
+     {
+      "name": "Proteză scheletată cu sisteme de ancorare speciale",
+      "price": "3.000 lei",
+      "note": ""
+     },
+     {
+      "name": "Cimentare element protetic",
+      "price": "200 lei",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "chirurgie",
+    "title": "Chirurgie orală",
+    "rows": [
+     {
+      "name": "Extracție dinte monoradicular (include anestezie, sutură, hemostatic)",
+      "price": "300 lei",
+      "note": ""
+     },
+     {
+      "name": "Extracție dinte pluriradicular (include anestezie, sutură, hemostatic)",
+      "price": "400 lei",
+      "note": ""
+     },
+     {
+      "name": "Extracție molar de minte erupt",
+      "price": "500 – 600 lei",
+      "note": ""
+     },
+     {
+      "name": "Extracție molar de minte inclus",
+      "price": "800 lei",
+      "note": ""
+     },
+     {
+      "name": "Gingivectomie",
+      "price": "400 lei",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "implantologie",
+    "title": "Implantologie",
+    "rows": [
+     {
+      "name": "Implant dentar Straumann, include capa de vindecare, fără bont implantar",
+      "price": "700 €",
+      "note": ""
+     },
+     {
+      "name": "Coroană metalo-ceramică pe implant",
+      "price": "1.500 lei",
+      "note": ""
+     },
+     {
+      "name": "Coroană full zirconiu pe implant",
+      "price": "2.000 lei",
+      "note": ""
+     },
+     {
+      "name": "Sinus lift intern",
+      "price": "100 €",
+      "note": ""
+     },
+     {
+      "name": "Sinus lift extern",
+      "price": "400 – 1.200 €",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "ortodontie",
+    "title": "Ortodonție",
+    "rows": [
+     {
+      "name": "Alignere (10–12 bucăți)",
+      "price": "12.000 lei",
+      "note": ""
+     },
+     {
+      "name": "Alignere (20–25 bucăți)",
+      "price": "18.000 lei",
+      "note": ""
+     },
+     {
+      "name": "Alignere (nelimitat)",
+      "price": "25.000 lei",
+      "note": ""
+     },
+     {
+      "name": "Aparat dentar metalic, o arcadă",
+      "price": "2.800 lei",
+      "note": ""
+     },
+     {
+      "name": "Aparat dentar safir, o arcadă",
+      "price": "3.800 lei",
+      "note": ""
+     },
+     {
+      "name": "Aparat mobil",
+      "price": "1.500 lei",
+      "note": ""
+     },
+     {
+      "name": "Arc lingual",
+      "price": "1.200 lei",
+      "note": ""
+     },
+     {
+      "name": "Arc transpalatinal",
+      "price": "1.200 lei",
+      "note": ""
+     },
+     {
+      "name": "Consultație de ortodonție",
+      "price": "150 lei",
+      "note": ""
+     },
+     {
+      "name": "Control aparat, două arcade",
+      "price": "280 lei",
+      "note": ""
+     },
+     {
+      "name": "Control aparat, o arcadă",
+      "price": "200 lei",
+      "note": ""
+     },
+     {
+      "name": "Control contenție",
+      "price": "150 lei",
+      "note": ""
+     },
+     {
+      "name": "Disjunctor",
+      "price": "2.000 lei",
+      "note": ""
+     },
+     {
+      "name": "Disjunctor ancorat pe mini-implanturi",
+      "price": "7.000 lei",
+      "note": ""
+     },
+     {
+      "name": "Disjunctor cu scut lingual",
+      "price": "2.500 lei",
+      "note": ""
+     },
+     {
+      "name": "Gutieră",
+      "price": "400 lei",
+      "note": ""
+     },
+     {
+      "name": "Îndepărtare aparat, o arcadă",
+      "price": "350 lei",
+      "note": ""
+     },
+     {
+      "name": "Menținător de spațiu",
+      "price": "1.200 lei",
+      "note": ""
+     },
+     {
+      "name": "Mini-implant ortodontic",
+      "price": "1.000 lei",
+      "note": ""
+     },
+     {
+      "name": "Plan de tratament ortodontic",
+      "price": "150 lei",
+      "note": ""
+     },
+     {
+      "name": "Preluare pacient în tratament ortodontic, o arcadă",
+      "price": "1.200 lei",
+      "note": ""
+     },
+     {
+      "name": "Recolare bracket, ceramic/safir",
+      "price": "120 lei",
+      "note": ""
+     },
+     {
+      "name": "Recolare bracket, metalic",
+      "price": "100 lei",
+      "note": ""
+     },
+     {
+      "name": "Retainer",
+      "price": "400 lei",
+      "note": ""
+     },
+     {
+      "name": "Scut lingual",
+      "price": "1.800 lei",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "copii",
+    "title": "Stomatologie pediatrică",
+    "rows": [
+     {
+      "name": "Ședință de acomodare",
+      "price": "150 lei",
+      "note": ""
+     },
+     {
+      "name": "Igienizare copil cu dentiție temporară",
+      "price": "150 lei",
+      "note": ""
+     },
+     {
+      "name": "Sigilare dinte permanent",
+      "price": "150 lei",
+      "note": ""
+     },
+     {
+      "name": "Obturație CIS / compozit, dinte temporar",
+      "price": "250 lei",
+      "note": ""
+     },
+     {
+      "name": "Tratament devitalizant (Caustinerv), dinte temporar „de lapte”",
+      "price": "150 lei",
+      "note": ""
+     },
+     {
+      "name": "Ședință intermediară în tratamentul devitalizant al dinților temporari (tricrezol-formalină)",
+      "price": "100 lei",
+      "note": ""
+     },
+     {
+      "name": "Obturație de canal pe bază de calciu + obturație CIS a dintelui temporar devitalizat",
+      "price": "200 lei",
+      "note": ""
+     },
+     {
+      "name": "Extracție dinte temporar cu anestezie de contact",
+      "price": "80 lei",
+      "note": ""
+     },
+     {
+      "name": "Extracție dinte temporar monoradicular, cu anestezie plexală",
+      "price": "150 lei",
+      "note": ""
+     },
+     {
+      "name": "Extracție dinte temporar pluriradicular, cu anestezie plexală",
+      "price": "200 lei",
+      "note": ""
+     },
+     {
+      "name": "Gutieră antibruxism",
+      "price": "400 lei",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "parodontologie",
+    "title": "Parodontologie",
+    "rows": [
+     {
+      "name": "Consult de specialitate cu măsurători de parodontometrie",
+      "price": "150 lei",
+      "note": ""
+     },
+     {
+      "name": "Chiuretaj în câmp deschis (per hemiarcadă)",
+      "price": "500 lei",
+      "note": ""
+     },
+     {
+      "name": "Chiuretaj în câmp închis (per hemiarcadă)",
+      "price": "500 lei",
+      "note": ""
+     },
+     {
+      "name": "Operație cu lambou",
+      "price": "400 – 600 lei",
+      "note": ""
+     },
+     {
+      "name": "Terapie laser după chiuretaj parodontal (ambele arcade)",
+      "price": "200 lei",
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ "reviews": {
+  "title": "Ce spun pacienții",
+  "image": "portada-luminoasa-1280.webp",
+  "items": [
+   {
+    "text": "Echipa de medici este remarcabilă: extrem de bine pregătită, atentă la nevoile pacientului și cu o abordare empatică. M-am simțit în siguranță pe tot parcursul tratamentului.",
+    "author": "Ionela V. · recenzie Google"
+   },
+   {
+    "text": "Sunt mulțumit de toate serviciile prestate la acest cabinet. Extracțiile măselelor de minte au fost rapide, fără dureri, iar aparatul dentar a îndreptat dinții fără dureri și complicații.",
+    "author": "Sergiu · recenzie Google"
+   },
+   {
+    "text": "Felicitări pentru echipa de profesioniști a cabinetului! Plombe rezistente și estetice, fără durere, rezultate rapide la îndreptarea dinților, extracții de măsele de minte fără dureri și o atmosferă calmă și relaxantă.",
+    "author": "Ioana P. · recenzie Google"
+   }
+  ],
+  "stars_text": "din 27 de recenzii",
+  "button": "Toate recenziile pe Google"
+ },
+ "booking": {
+  "title": "Programați-vă acum",
+  "lead": "Sunați-ne și stabilim împreună ziua și ora.",
+  "note": "Vă rugăm să nu trimiteți pe e-mail detalii medicale sensibile: le discutăm la consultație."
+ },
+ "contact": {
+  "title": "Cum ajungeți",
+  "map": "harta-1280.webp",
+  "map_mobile": "harta-m-720.webp",
+  "map_alt": "Harta zonei Brâncuși cu locul cabinetului pe Drumul Valea Doftanei",
+  "address_title": "Centrul Medical Brâncuși, etaj 2, cabinet 4",
+  "address_text": "Drumul Valea Doftanei nr. 113, Sector 6, 061981 București",
+  "schedule_title": "Program",
+  "schedule_text": "Luni – Vineri: 09:00 – 18:00\nSâmbătă și duminică: doar cu programare",
+  "transport_title": "Transport în comun",
+  "transport_text": "Troleibuzul 93, stația Cartier Constantin Brâncuși (capăt de linie)",
+  "directions_label": "Indicații în Google Maps",
+  "directions_link": "https://www.google.com/maps/dir/?api=1&destination=44.4178544,26.0029068",
+  "call_label": "Sună:"
+ },
+ "faq": {
+  "title": "Întrebări frecvente",
+  "items": [
+   {
+    "q": "Cât costă prima consultație?",
+    "a": "Consultația primară costă 100 lei. Consultația de specialitate, în care facem planul de tratament cu toate etapele și costurile, costă 200 lei."
+   },
+   {
+    "q": "Lucrați și sâmbăta sau duminica?",
+    "a": "De luni până vineri avem program între 09:00 și 18:00. În weekend vă primim doar cu programare: sunați-ne la 0723 198 723."
+   },
+   {
+    "q": "Ce implanturi folosiți și cât costă?",
+    "a": "Folosim implanturi Straumann. Implantul costă 700 € și include capa de vindecare, fără bontul implantar. Coroana pe implant costă de la 1.500 lei. Pentru o arcadă întreagă facem și lucrări fixe pe 4 implanturi sau mai multe (All-on-4, All-on-X)."
+   },
+   {
+    "q": "De la ce vârstă îl aduc pe copil la dentist?",
+    "a": "Cât mai devreme, ca să se obișnuiască. Începem cu o ședință de acomodare (150 lei). Recomandăm și un consult ortodontic pe la 7 ani, ca să prindem la timp dinții care cresc strâmb."
+   },
+   {
+    "q": "Cât de des trebuie să vin la control?",
+    "a": "La cel mult 6 luni, cu detartraj și periaj profesional. Caria și boala gingiei nu dor la început, așa că le prindem doar la control, când tratamentul e simplu și mai ieftin."
+   },
+   {
+    "q": "Cum ajung cu transportul în comun?",
+    "a": "Cabinetul 4 e la etajul 2 al Centrului Medical Brâncuși, pe Drumul Valea Doftanei 113. Cu troleibuzul 93 coborâți la capăt, la stația Cartier Constantin Brâncuși."
+   }
+  ]
+ },
+ "footer": {
+  "tagline": "Cabinet de medicină dentară în Centrul Medical Brâncuși, din 1 decembrie 2010.",
+  "address": "Drumul Valea Doftanei 113, etaj 2, cabinet 4\nSector 6, 061981 București",
+  "schedule": "Luni – Vineri: 09:00 – 18:00\nWeekend: cu programare",
+  "legal_name": "CMI Lazăr Cristina Alina · Eurosmile"
+ },
+ "general": {
+  "phone1": "0723 198 723",
+  "phone2": "0770 957 297",
+  "email": "contact@eurosmile.ro",
+  "rating": "4,9",
+  "reviews_count": "27",
+  "maps_url": "https://maps.google.com/?cid=8582115936704222748",
+  "seo_title": "Eurosmile · Cabinet stomatologic în Drumul Taberei, Sector 6",
+  "seo_description": "Cabinet de medicină dentară în Centrul Medical Brâncuși, Drumul Taberei, din 2010. Implanturi Straumann, ortodonție, tratamente de canal, coroane din zirconiu, stomatologie pentru copii. Prețuri publice. Programări: 0723 198 723."
+ }
+}

@@ -1,0 +1,23 @@
+.es-admin{max-width:900px}
+.es-admin form{margin-top:18px}
+.es-group{background:#fff;border:1px solid #dcdcde;padding:6px 20px 16px;margin:0 0 22px}
+.es-group legend{font-size:15px;font-weight:600;padding:2px 8px;background:#f0f0f1;border:1px solid #dcdcde}
+.es-field{margin:14px 0}
+.es-field>label{display:block;font-weight:600;margin-bottom:4px}
+.es-field.es-bool>label{font-weight:400}
+.es-field .description{margin-top:4px}
+.es-repeater{margin:20px 0}
+.es-repeater h3{font-size:14px;margin:0 0 8px}
+.es-item{background:#fff;border:1px solid #c3c4c7;margin-bottom:6px}
+.es-item summary{display:flex;align-items:center;gap:10px;padding:8px 12px;cursor:pointer}
+.es-item[open]>summary{border-bottom:1px solid #dcdcde;background:#f6f7f7}
+.es-item-title{font-weight:600}
+.es-item-extra{color:#50575e}
+.es-tools{margin-left:auto;white-space:nowrap}
+.es-item-body{padding:4px 16px 12px}
+.es-item .es-item{background:#fbfbfc}
+.es-image{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.es-preview{display:block;max-width:180px;max-height:120px;background:#eee}
+.es-preview[hidden]{display:none}
+.es-actions{position:sticky;bottom:0;background:#f0f0f1;padding:12px 0;margin:0;border-top:1px solid #dcdcde}
+.es-undo{margin-top:12px}

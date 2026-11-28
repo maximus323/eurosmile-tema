@@ -1,0 +1,20 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/wp-admin/admin.php?page=eurosmile-continut",
+  "login": true,
+  "preferredVersions": { "php": "8.3", "wp": "latest" },
+  "steps": [
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "git:directory",
+        "url": "https://github.com/maximus323/eurosmile-tema",
+        "ref": "main",
+        "refType": "branch",
+        "path": "eurosmile"
+      },
+      "options": { "activate": true, "targetFolderName": "eurosmile" }
+    },
+    { "step": "setSiteOptions", "options": { "blogname": "Eurosmile", "permalink_structure": "/%postname%/" } }
+  ]
+}
