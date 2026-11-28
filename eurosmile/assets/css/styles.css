@@ -412,7 +412,7 @@ html:has(.lb[open]){overflow:hidden}
   .mobile-menu a:not(.btn){color:#fff;font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08)}
   .mobile-menu .btn{margin-top:20px}
   .mobile-menu .btn svg{width:15px;height:15px}
-  .site-header.is-scrolled .header-row{height:64px}
+  .site-header.is-scrolled .header-row{height:var(--header-h)} /* en móvil y tablet la cabecera no cambia de alto: no salta al hacer scroll */
 }
 @media (max-width:860px){
   .circles{grid-template-columns:1fr 1fr;gap:40px 18px}
@@ -469,6 +469,8 @@ html:has(.lb[open]){overflow:hidden}
 /* WordPress */
 .admin-bar .site-header{top:32px}
 @media (max-width:782px){.admin-bar .site-header{top:46px}}
+/* En el móvil WordPress deja que su barra se vaya con el scroll; la fijamos para que no quede un hueco encima de la cabecera */
+@media screen and (max-width:600px){#wpadminbar{position:fixed}}
 .legal img{height:auto}
 
 /* Formulario de contacto (en «Programare») */
