@@ -205,7 +205,7 @@
     }
    ],
    "btn1": "Programează copilul",
-   "btn1_link": "tel:+40723198723",
+   "btn1_link": "tel:+40770957297",
    "btn2": "Toate tarifele",
    "btn2_link": "#tarife-copii",
    "image": "rand-copii-900.webp",
@@ -1210,7 +1210,7 @@
    },
    {
     "q": "Care este programul cabinetului?",
-    "a": "Luni, miercuri și vineri avem program între 14:00 și 20:00, iar marți și joi între 08:00 și 13:00. Pentru o programare sunați-ne la 0723 198 723."
+    "a": "Luni, miercuri și vineri avem program între 14:00 și 20:00, iar marți și joi între 08:00 și 13:00. Pentru o programare sunați-ne la 0770 957 297."
    },
    {
     "q": "Ce implanturi folosiți și cât costă?",
@@ -1247,13 +1247,13 @@
    { "mon": false, "tue": true, "wed": false, "thu": true, "fri": false, "sat": false, "sun": false, "opens": "08:00", "closes": "13:00" }
   ],
   "hours_note": "",
-  "phone1": "0723 198 723",
-  "phone2": "0770 957 297",
+  "phone1": "0770 957 297",
+  "phone2": "",
   "email": "contact@eurosmile.ro",
   "rating": "4,9",
   "reviews_count": "27",
   "maps_url": "https://maps.google.com/?cid=8582115936704222748",
   "seo_title": "Eurosmile · Cabinet stomatologic în Drumul Taberei, Sector 6",
-  "seo_description": "Cabinet de medicină dentară în Centrul Medical Brâncuși, Drumul Taberei, din 2010. Implanturi Straumann, ortodonție, tratamente de canal, coroane din zirconiu, stomatologie pentru copii. Prețuri publice. Programări: 0723 198 723."
+  "seo_description": "Cabinet de medicină dentară în Centrul Medical Brâncuși, Drumul Taberei, din 2010. Implanturi Straumann, ortodonție, tratamente de canal, coroane din zirconiu, stomatologie pentru copii. Prețuri publice. Programări: 0770 957 297."
  }
 }

@@ -64,7 +64,7 @@ function es_sections_schema(): array {
 									es_f( 'image', 'Fotografie (opțional)', 'image' ),
 									es_f( 'image_alt', 'Descrierea fotografiei' ),
 									es_f( 'button', 'Buton: text (opțional)' ),
-									es_f( 'button_link', 'Buton: link', 'link', array( 'help' => 'O pagină, un telefon (tel:0723198723) sau o secțiune (#tarife).' ) ),
+									es_f( 'button_link', 'Buton: link', 'link', array( 'help' => 'O pagină, un telefon (tel:0770957297) sau o secțiune (#tarife).' ) ),
 									es_f( 'hidden', 'Ascunde temporar această secțiune', 'bool' ),
 								),
 							)

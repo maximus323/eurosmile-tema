@@ -232,7 +232,7 @@ function es_schema(): array {
 								)
 							),
 							es_f( 'btn1', 'Primul buton: text' ),
-							es_f( 'btn1_link', 'Primul buton: link', 'link', array( 'help' => 'De exemplu: #caz-8 sau tel:+40723198723' ) ),
+							es_f( 'btn1_link', 'Primul buton: link', 'link', array( 'help' => 'De exemplu: #caz-8 sau tel:+40770957297' ) ),
 							es_f( 'btn2', 'Al doilea buton: text' ),
 							es_f( 'btn2_link', 'Al doilea buton: link', 'link' ),
 							es_f( 'image', 'Fotografie', 'image' ),
