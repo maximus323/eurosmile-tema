@@ -43,7 +43,15 @@ function es_form_stamp_ok( string $stamp ): bool {
 }
 
 function es_form_rate_key(): string {
-	$ip = isset( $_SERVER['REMOTE_ADDR'] ) ? sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ) ) : '';
+	// Detrás de Cloudflare, REMOTE_ADDR es la IP de Cloudflare: todos los visitantes compartirían el límite.
+	$ip = '';
+	foreach ( array( 'HTTP_CF_CONNECTING_IP', 'REMOTE_ADDR' ) as $key ) {
+		$value = isset( $_SERVER[ $key ] ) ? sanitize_text_field( wp_unslash( $_SERVER[ $key ] ) ) : '';
+		if ( filter_var( $value, FILTER_VALIDATE_IP ) ) {
+			$ip = $value;
+			break;
+		}
+	}
 	return 'es_form_' . md5( $ip );
 }
 
