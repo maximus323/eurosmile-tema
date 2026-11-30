@@ -27,7 +27,7 @@ $es_email  = (string) es( 'general.email' );
     </div>
   </div>
   <div class="wrap footer-bottom">
-    <p>© 2010–<?php echo esc_html( wp_date( 'Y' ) ); ?> <?php echo esc_html( (string) es( 'footer.legal_name' ) ); ?><?php if ( es( 'footer.cui' ) ) : ?> · CUI <?php echo esc_html( (string) es( 'footer.cui' ) ); ?><?php endif; ?></p>
+    <p>© 2010–<?php echo esc_html( wp_date( 'Y' ) ); ?> <?php echo esc_html( (string) es( 'footer.legal_name' ) ); ?></p>
     <nav aria-label="Informații legale">
       <a href="<?php echo esc_url( home_url( '/politica-de-confidentialitate/' ) ); ?>">Confidențialitate</a>
       <a href="<?php echo esc_url( home_url( '/politica-de-cookies/' ) ); ?>">Cookies</a>

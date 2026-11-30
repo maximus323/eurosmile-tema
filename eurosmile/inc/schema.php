@@ -46,8 +46,8 @@ function es_schema(): array {
 						'fields' => array(
 							es_f( 'tagline', 'Text de prezentare', 'textarea' ),
 							es_f( 'address', 'Adresă', 'textarea' ),
-							es_f( 'legal_name', 'Numele firmei' ),
-							es_f( 'cui', 'CUI (cod fiscal)', 'text', array( 'help' => 'Apare în subsol, după numele firmei.' ) ),
+							es_f( 'legal_name', 'Text în subsol, după ©', 'text', array( 'help' => 'Numele firmei și CUI-ul apar în Termeni și condiții și în Politica de confidențialitate.' ) ),
+							es_f( 'cui', 'CUI (cod fiscal)', 'text', array( 'help' => 'Nu apare pe pagină: îl folosește doar Google, ca să identifice cabinetul.' ) ),
 							es_f(
 								'badges',
 								'Insigne în subsol (ANPC etc.)',
